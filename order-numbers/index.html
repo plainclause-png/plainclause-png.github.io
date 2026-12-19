@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sequential Order Numbers in WooCommerce: Setup Guide</title>
+<meta name="description" content="Give WooCommerce orders clean sequential numbers with your own prefix and date tokens, with no gaps from abandoned checkouts. Setup guide.">
+<link rel="canonical" href="https://plainclause-png.github.io/order-numbers/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Plainclause">
+<meta property="og:title" content="Sequential Order Numbers in WooCommerce: Setup Guide">
+<meta property="og:description" content="Give WooCommerce orders clean sequential numbers with your own prefix and date tokens, with no gaps from abandoned checkouts. Setup guide.">
+<meta property="og:url" content="https://plainclause-png.github.io/order-numbers/">
+<meta property="og:image" content="https://plainclause-png.github.io/assets/order-numbers/shot-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Plainclause Sequential Order Numbers for WooCommerce", "applicationCategory": "BusinessApplication", "operatingSystem": "WordPress", "description": "Give WooCommerce orders clean sequential numbers with your own prefix and date tokens, with no gaps from abandoned checkouts. Setup guide.", "url": "https://plainclause-png.github.io/order-numbers/", "publisher": {"@type": "Organization", "name": "Plainclause"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "downloadUrl": "https://wordpress.org/plugins/plainclause-order-numbers/"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="../">Plainclause</a></div></header>
+<main id="main" class="wrap">
+<p class="crumb"><a href="../">Plainclause</a> / Guides</p>
+<h1>How to get sequential order numbers with a prefix in WooCommerce</h1>
+
+<h2>The problem</h2>
+<p>WooCommerce uses the database ID as the order number, so numbers jump (1052, 1057, 1063) because products, coupons and abandoned checkouts share the same counter.</p><p>This plugin gives every new order a clean sequential number such as INV-2026-01001, INV-2026-01002, INV-2026-01003. The number shows everywhere WooCommerce shows an order number.</p>
+<h2>Set it up, step by step</h2>
+<ol class="steps">
+<li><strong>Install and activate.</strong> Install the plugin and activate it. WooCommerce must be active.</li>
+<li><strong>Open the settings.</strong> Go to WooCommerce &gt; Settings &gt; Order numbers.</li>
+<li><strong>Choose start number, prefix and digits.</strong> Set a start number, a prefix (date tokens {YYYY}, {YY}, {MM} and {DD} are allowed, for example INV-{YYYY}-) and the minimum number of digits. The next number is previewed below the settings.</li>
+<li><strong>Save.</strong> Save the settings. New orders get the new numbers from now on; existing orders keep their current numbers.</li>
+<li><strong>Check an order.</strong> Place a test order and check the Orders screen, the order page, the customer email, My account and the order-received page.</li>
+</ol>
+<h2>Screenshots</h2>
+<figure><img src="../assets/order-numbers/shot-1.jpg" alt="The WooCommerce Orders screen with sequential order numbers and a date prefix." width="1200" height="619" loading="lazy"><figcaption>The Orders screen with sequential numbers and a date prefix.</figcaption></figure>
+<figure><img src="../assets/order-numbers/shot-2.jpg" alt="Order number settings: start number, prefix, minimum digits and next-number preview." width="1200" height="778" loading="lazy"><figcaption>Settings: start number, prefix with date tokens, minimum digits and a preview of the next number.</figcaption></figure>
+<figure><img src="../assets/order-numbers/shot-3.jpg" alt="The order-received page showing the new sequential order number." width="1200" height="656" loading="lazy"><figcaption>The customer sees the same number on the order-received page, in emails and in My account.</figcaption></figure>
+<figure><img src="../assets/order-numbers/shot-4.jpg" alt="A single order page in the admin showing the new order number." width="1200" height="638" loading="lazy"><figcaption>The order page shows the new number.</figcaption></figure>
+<figure><img src="../assets/order-numbers/shot-5.jpg" alt="Searching orders by number on the Orders screen." width="1200" height="394" loading="lazy"><figcaption>Search orders by number on the Orders screen.</figcaption></figure>
+<h2>What the free plugin does</h2>
+<p>Plainclause Sequential Order Numbers for WooCommerce is free and stays free.</p>
+<ul>
+<li>Sequential numbers for new orders: 1, 2, 3 or any start number you choose.</li>
+<li>A prefix with date tokens and zero padding to a minimum number of digits.</li>
+<li>Abandoned block-checkout drafts and unsaved admin orders never use a number.</li>
+<li>An atomic counter, so two orders placed at the same moment never get the same number.</li>
+<li>Raising the start number moves the sequence forward; lowering it never reuses numbers. Existing orders keep their numbers.</li>
+<li>Search orders by number, and customers can use the number in the WooCommerce order tracking form.</li>
+<li>Works with HPOS and the classic order storage, and with the cart and checkout blocks. No external services.</li>
+</ul>
+
+<p class="note" role="note">This plugin is a tool, not accounting, tax or legal advice. Check your local invoicing rules.</p>
+<h2>What Pro adds</h2>
+<p>An optional paid add-on, installed separately:</p>
+<ul>
+<li>A suffix with date tokens (for example -{YY}).</li>
+<li>Restart the counter every year, month or day.</li>
+<li>A custom increment (count in steps of 2, 10, and so on).</li>
+<li>A separate sequence for free orders (for example FREE-0001).</li>
+<li>Number only paid orders, for a gap-free invoice-style sequence.</li>
+</ul>
+<p><a class="button" href="https://checkout.freemius.com/plugin/42817/plan/74527/" rel="noopener">Get Pro from $29 a year (one site)</a></p>
+<p class="small">Sold by Freemius. Purchases are sold and processed by Freemius, Inc. as merchant of record. This site never takes payment. See <a href="../refunds/">Refunds</a>.</p>
+<!-- VIDEO -->
+<h2>Frequently asked questions</h2>
+<details><summary>Will my existing orders be renumbered?</summary><p>No. Orders placed before activation keep their current number. Only new orders get sequential numbers.</p></details>
+<details><summary>Can numbers repeat or skip?</summary><p>Numbers never repeat. Orders that are abandoned as block-checkout drafts never take a number. Failed or cancelled orders that were placed do keep their number; the Pro add-on can number only paid orders if you need a gap-free sequence.</p></details>
+<details><summary>What happens if I deactivate the plugin?</summary><p>Orders show their database ID again. The numbers stay stored on the orders and come back when you reactivate.</p></details>
+<details><summary>Does it work with High-Performance Order Storage (HPOS)?</summary><p>Yes. It works with HPOS and with the classic order storage, and with the cart and checkout blocks and the classic checkout.</p></details>
+<details><summary>Can I search for an order by its new number?</summary><p>Yes. Type the number, with or without the prefix, into the search box on the Orders screen.</p></details>
+<details><summary>Is this accounting or tax advice?</summary><p>No. Check your local invoicing rules; some countries require gap-free invoice numbering.</p></details>
+<h2>Links</h2>
+<ul>
+<li><a href="https://wordpress.org/plugins/plainclause-order-numbers/" rel="noopener">Plainclause Sequential Order Numbers for WooCommerce on WordPress.org</a></li>
+<li><a href="https://wordpress.org/support/plugin/plainclause-order-numbers/" rel="noopener">Support forum on WordPress.org</a></li>
+</ul>
+</main>
+<footer class="site"><div class="wrap">
+<nav aria-label="Guides"><a href="../eu-energy-label/">Show the EU energy label and product information sheet</a> <a href="../withdrawal-button/">Add the EU withdrawal button and the legal guarantee notice</a> <a href="../order-numbers/">Get clean sequential order numbers with your own prefix</a> <a href="../store-vacation-mode/">Put your shop in vacation mode without hiding products</a> <a href="../custom-order-status/">Add your own order statuses with colours and emails</a></nav>
+<nav aria-label="Legal"><a href="../terms/">Terms</a> <a href="../privacy/">Privacy</a> <a href="../refunds/">Refunds</a></nav>
+<p>&copy; 2026 Plainclause</p>
+</div></footer>
+</body>
+</html>
