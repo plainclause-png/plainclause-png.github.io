@@ -30,15 +30,16 @@
 <li><strong>Install and activate.</strong> Install the plugin and activate it. WooCommerce must be active. A withdrawal page is created on activation.</li>
 <li><strong>Open the settings.</strong> Go to WooCommerce &gt; Settings &gt; EU Withdrawal &amp; Guarantee.</li>
 <li><strong>Check the page, period and labels.</strong> Check the withdrawal page, the withdrawal period and the labels. The button and confirmation labels are editable, so you can use the wording your country prescribes.</li>
+<li><strong>Exclude products if you need to.</strong> Some goods have no right of withdrawal, such as custom-made or perishable ones (Article 16 of Directive 2011/83/EU). Choose those products or categories. Customers see that they are excluded and cannot select them, but a statement is never rejected.</li>
 <li><strong>Choose where the button appears.</strong> The button can appear in the site footer, on eligible orders in My Account and in customer order emails (each optional), and anywhere with the [ewbgn_withdrawal_button] shortcode.</li>
-<li><strong>Check the guarantee notice.</strong> The official notices are included, so there is nothing to upload. On a new install the notice is already on; if you updated from an older version, check that it is enabled. It follows the language of the page, or you can pick one of the 24 EU languages or your own image. It can show on product pages, the cart, the checkout or as a footer link, or anywhere with [ewbgn_guarantee_notice].</li>
+<li><strong>Check the guarantee notice.</strong> The official notices are included, so there is nothing to upload. On a new install the notice is already on; if you updated from an older version, check that it is enabled. It follows the language of the page, or you can pick one of the 24 EU languages or your own image. It can show on product pages, the cart, the checkout, in order confirmation emails or as a footer link, or anywhere with [ewbgn_guarantee_notice].</li>
 </ol>
 <h2>Watch it (2:33 video)</h2>
 <p><a class="video" href="https://www.youtube.com/watch?v=YDOF8NxX2Hc" rel="noopener"><img src="../assets/withdrawal-button/video.jpg" alt="Video: How to Add the EU Withdrawal Button to WooCommerce (Free Plugin)" width="1280" height="720" loading="lazy"></a></p>
 <p class="small">Opens on YouTube. Captions only, no sound needed.</p>
 <h2>Screenshots</h2>
 <figure><img src="../assets/withdrawal-button/shot-1.jpg" alt="Step 1 of the withdrawal flow: the withdrawal statement form." width="1200" height="699" loading="lazy"><figcaption>Step 1: the withdrawal statement form. Logged-in customers pick their order; guests type the order number.</figcaption></figure>
-<figure><img src="../assets/withdrawal-button/shot-2.jpg" alt="Step 2 of the withdrawal flow: the Confirm withdrawal step." width="1200" height="699" loading="lazy"><figcaption>Step 2: the separate Confirm withdrawal step.</figcaption></figure>
+<figure><img src="../assets/withdrawal-button/shot-2.jpg" alt="Step 2 of the withdrawal flow: the Confirm withdrawal step." width="1200" height="819" loading="lazy"><figcaption>Step 2: all items are selected, the customer unticks what they keep, then presses Confirm withdrawal.</figcaption></figure>
 <figure><img src="../assets/withdrawal-button/shot-3.jpg" alt="The receipt shown to the customer after confirming a withdrawal." width="1200" height="699" loading="lazy"><figcaption>The receipt shown after confirmation. The same details go out by email immediately.</figcaption></figure>
 <figure><img src="../assets/withdrawal-button/shot-4.jpg" alt="The Withdrawals list in the WooCommerce admin with a Mark processed action." width="1200" height="699" loading="lazy"><figcaption>Every statement is logged under WooCommerce &gt; Withdrawals, with a Mark processed action.</figcaption></figure>
 <figure><img src="../assets/withdrawal-button/shot-5.jpg" alt="Plugin settings: labels, withdrawal period, button placement and guarantee notice." width="1200" height="699" loading="lazy"><figcaption>Settings: labels, withdrawal period, where the button appears, and the guarantee notice.</figcaption></figure>
@@ -52,9 +53,11 @@
 <li>A notification email to the shop, an order note, and a list of all statements under WooCommerce &gt; Withdrawals with a Mark processed action.</li>
 <li>Statements are always accepted and recorded. Unmatched order numbers or emails and late statements are flagged for you, not blocked.</li>
 <li>Logged-in customers pick their order from a list; guests type the order number.</li>
-<li>The official legal guarantee notice in all 24 EU languages, unmodified, shown as a thumbnail, text link or full notice, with a link to the page its QR code opens. It is left out for virtual products.</li>
+<li>Withdraw from the whole order or only some items and quantities. The rest can still be withdrawn from later.</li>
+<li>Exclude products or categories without a right of withdrawal.</li>
+<li>The official legal guarantee notice in all 24 EU languages, unmodified, shown as a thumbnail, text link or full notice, with a link to the page its QR code opens. It can also go at the end of order confirmation emails. It is left out for virtual products.</li>
 <li>Form, emails and settings in English, German, French, Spanish, Italian, Dutch and Polish.</li>
-<li>Spam protection: a hidden field, a limit per connection and a daily email limit per address.</li>
+<li>Abuse protection: a hidden field, limits per connection and per email address, and a limit on how often a guest can look up the items of an order.</li>
 <li>Works with High-Performance Order Storage and sequential order number plugins. No external services, no tracking.</li>
 </ul>
 <p>Official text: </p><ul>
@@ -65,7 +68,7 @@
 </ul>
 <p class="note" role="note">This plugin is a tool, not legal advice. It does not make your shop compliant by itself: check the wording and the withdrawal period that apply in the countries you sell to, and your own terms. Some Member States prescribe specific wording for the button; you can change the labels in the settings.</p>
 <h2>Frequently asked questions</h2>
-<details><summary>Does the consumer have to give a reason?</summary><p>No. The form asks only for what Article 11a lists: name, the contract (order) and the email for the confirmation. An optional field lets them name specific items.</p></details>
+<details><summary>Does the consumer have to give a reason?</summary><p>No. The form asks only for what Article 11a lists: name, the contract (order) and the email for the confirmation. On the confirm step they can keep the whole order selected or choose items and quantities.</p></details>
 <details><summary>What happens if the order number or email does not match?</summary><p>The statement is still recorded and acknowledged, and the shop notification says it was not matched automatically, so a typo never blocks a valid withdrawal. You can switch on strict matching in the settings.</p></details>
 <details><summary>Does the plugin refund orders automatically?</summary><p>No. Refunds and returns stay in your normal WooCommerce workflow. The statement is attached to the order as a note.</p></details>
 <details><summary>Does the plugin send data anywhere?</summary><p>No. It makes no external requests. Statements are stored in your WordPress database.</p></details>
